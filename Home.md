@@ -14,6 +14,7 @@ Coming soon
 Articles:
 - [Practical recommendations for gradient-based training of deep architectures](https://arxiv.org/abs/1206.5533), Y. Bengio, 2012
 - [Representation Learning: A Review and New Perspectives](https://arxiv.org/abs/1206.5538), Y. Bengio, 2012
+
 Other:
 - [A Neural Network Playground](playground.tensorflow.org)
 - [Neural Network Course at USherbrooke](http://info.usherbrooke.ca/hlarochelle/cours/ift725_A2013/contenu.html)
